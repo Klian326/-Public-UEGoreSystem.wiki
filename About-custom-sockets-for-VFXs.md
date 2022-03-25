@@ -3,9 +3,7 @@
 
 As described in the [Data Structure](https://github.com/Klian326/UEGoreSystem/wiki/2.-Fill-the-Data-Structure#bodymap) page, the GoreSystemComponent will spawn a list of Decoration Meshes (both Static and Skeletal are supported) attached to the "parent" skeletal mesh component once a limb is detached.
 
-It is important to follow some simple rules to use this feature of the plugin:
-
-## Use custom sockets
+It is important to follow some simple rules to use this feature:
 
 Using custom sockets will allow you to use the editor's tools to set the correct transforms for your decoration meshes.
 
@@ -22,9 +20,9 @@ Remember, you can use as many socket you wish if you have to handle multiple mod
 
 ![image](https://user-images.githubusercontent.com/48155922/155403926-991a08fb-ba81-49f8-b972-556dc5dcee52.png)
 
-## Example video [Metahuman skeleton]
+# Example video [Metahuman skeleton]
 
-# [DecoMesh Sockets Video](https://youtu.be/3_AuTNyB4vU)
+[DecoMesh Sockets Video](https://youtu.be/3_AuTNyB4vU)
 
 # Spill sockets
 

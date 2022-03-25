@@ -24,7 +24,7 @@ Remember, you can use as many socket you wish if you have to handle multiple mod
 
 ## Example video [Metahuman skeleton]
 
-### [DecoMesh Sockets Video](https://youtu.be/3_AuTNyB4vU)
+# [DecoMesh Sockets Video](https://youtu.be/3_AuTNyB4vU)
 
 # Spill sockets
 

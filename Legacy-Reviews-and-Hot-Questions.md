@@ -23,6 +23,7 @@
 # Hot Questions
 
 ![image](https://user-images.githubusercontent.com/48155922/213781820-1f68c48b-fd69-4808-8d97-30a2dc573ca3.png)
+_^^^ I was replying to the question, not the title. In other words, you don't need to sew the section if you're using auto-mode._
 ![image](https://user-images.githubusercontent.com/48155922/213781437-b0bec193-945f-496f-9667-1097fa003873.png)
 ![image](https://user-images.githubusercontent.com/48155922/213781487-5ed56f81-5c31-4fbe-bd96-00920474b0c4.png)
 ![image](https://user-images.githubusercontent.com/48155922/213781511-699fb3c2-6074-4477-9b89-a8713621ebe9.png)

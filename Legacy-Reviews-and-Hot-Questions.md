@@ -1,4 +1,35 @@
-# Reviews and hot questions
+# Reviews and older Q&A
+
+Marketplace reviews and a set of questions that came up often while the wiki was still thin. The answers below are written out; the screenshots are the originals.
+
+For current setup issues start with [Troubleshooting](Troubleshooting).
+
+---
+
+## Short answers (the “hot questions”)
+
+**Do I have to cut the mesh in Blender?**  
+No. That is only for pre-cut limb assets. Auto dismemberment clones the whole mesh. You do not sew sections back together in auto mode.
+
+**Can I use Mixamo / a custom skeleton?**  
+Yes. You need a `root`, a Physics Asset, and an AnimBP parented to `UEGoreSystemAnimInstance` with a Pose Snapshot. [Video](https://youtu.be/Sef1XSLfpe4).
+
+**Why is `ApplyGoreDamage` not detaching?**  
+The bone must be in Body Map, health must reach 0, and `Is Dead` must be true (unless the bone is in Ignore Is Dead).
+
+**Can I break a detached limb again?**  
+No. The flying piece is a new component. You also cannot break a parent after a child in that chain is already gone.
+
+**Lyra limbs are invisible.**  
+Call `SetVisualMeshComponent` when cosmetics change. [Lyra](4.-Procedural-Control-Rig#invisible-limbs).
+
+**Blood stays after the Lyra dissolve.**  
+`DestroyAllAttachedGoreFXs`, then deactivate the component.
+
+**The weapon disappears.**  
+You broke `hand_r` / `upperarm_r`. Leave those bones out of Body Map.
+
+---
 
 ## Positive reviews
 
@@ -16,22 +47,28 @@
 ![Review](https://user-images.githubusercontent.com/48155922/213781089-d9aed79c-fbd9-4cc1-af2d-cd8077d548b7.png)
 ![Review](https://user-images.githubusercontent.com/48155922/213781129-c9cb711a-3c7f-4e76-b555-0c358b448459.png)
 
-## Negative reviews
+---
+
+## Critical reviews
+
+These were fair. The pages in this wiki exist so the same gaps are covered in writing: AnimBP parent class, Physics Asset bodies, `Is Dead`, Lyra visual mesh, and Mixamo root.
 
 ![Review](https://user-images.githubusercontent.com/48155922/213781202-6e8ce81a-5292-4458-9794-2bd56e12f15d.png)
 ![Review](https://user-images.githubusercontent.com/48155922/213781234-b888d382-1e65-4066-b3c5-761b878be652.png)
 ![Review](https://user-images.githubusercontent.com/48155922/213781266-3f625998-d36e-4d78-823a-9de2dc756142.png)
 
-## Hot questions
+---
 
-![Question](https://user-images.githubusercontent.com/48155922/213781820-1f68c48b-fd69-4808-8d97-30a2dc573ca3.png)
+## Original question screenshots
 
-The reply above is to the **question body**, not the title: **you do not need to sew the mesh back together if you use auto-dismemberment.**
+The reply under the first image is to the **question body**, not the title: you do **not** need to sew the mesh if you use auto-dismemberment.
 
-![Question](https://user-images.githubusercontent.com/48155922/213781437-b0bec193-945f-496f-9667-1097fa003873.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781487-5ed56f81-5c31-4fbe-bd96-00920474b0c4.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781511-699fb3c2-6074-4477-9b89-a8713621ebe9.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781542-fae04570-b29b-49f8-801b-ac3b6f60567b.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781617-312fff3a-5136-428c-b519-6034fba79da4.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781649-58071a21-bcfd-4b06-b9ee-aea846894573.png)
-![Question](https://user-images.githubusercontent.com/48155922/213781741-a8cd7e0b-cf1c-477c-88c7-67fee8eb7e09.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781820-1f68c48b-fd69-4808-8d97-30a2dc573ca3.png)
+
+![Q](https://user-images.githubusercontent.com/48155922/213781437-b0bec193-945f-496f-9667-1097fa003873.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781487-5ed56f81-5c31-4fbe-bd96-00920474b0c4.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781511-699fb3c2-6074-4477-9b89-a8713621ebe9.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781542-fae04570-b29b-49f8-801b-ac3b6f60567b.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781617-312fff3a-5136-428c-b519-6034fba79da4.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781649-58071a21-bcfd-4b06-b9ee-aea846894573.png)
+![Q](https://user-images.githubusercontent.com/48155922/213781741-a8cd7e0b-cf1c-477c-88c7-67fee8eb7e09.png)
